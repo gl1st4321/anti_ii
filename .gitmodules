@@ -1,0 +1,24 @@
+[submodule "zero-slop"]
+	path = upstream/zero-slop
+	url = https://github.com/manavmishra/ZeroSlop.git
+[submodule "human-writing"]
+	path = upstream/human-writing
+	url = https://github.com/codemistake/human-writing.git
+[submodule "humanizer"]
+	path = upstream/humanizer
+	url = https://github.com/Winkey86/humanizer-agent-skill.git
+[submodule "taste"]
+	path = upstream/taste
+	url = https://github.com/Leonxlnx/taste-skill.git
+[submodule "ui-ux"]
+	path = upstream/ui-ux
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "motion"]
+	path = upstream/motion
+	url = https://github.com/kylezantos/design-motion-principles.git
+[submodule "awesome-design-md"]
+	path = upstream/awesome-design-md
+	url = https://github.com/VoltAgent/awesome-design-md.git
+[submodule "style-extractor"]
+	path = upstream/style-extractor
+	url = https://github.com/bergside/design-md-chrome.git
