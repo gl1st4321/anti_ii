@@ -18,7 +18,7 @@ foreach ($dir in @("$UserRoot/.agents/skills", "$UserRoot/.gemini/config/skills"
     $src = Join-Path "$PSScriptRoot/upstream" $map[$key]
     $dest = Join-Path $dir $key
     if (Test-Path $dest) {
-      if (!(Test-Path "$dest/SKILL.md") -or (Get-FileHash "$dest/SKILL.md").Hash -ne (Get-FileHash "$src/SKILL.md").Hash) {
+      if (!(Test-Path "$dest/SKILL.md") -or ([IO.File]::ReadAllText("$dest/SKILL.md").Replace([string][char]13, [string]::Empty)) -cne ([IO.File]::ReadAllText("$src/SKILL.md").Replace([string][char]13, [string]::Empty))) {
         Write-Warning "Existing installation preserved at $dest"
       }
       continue
